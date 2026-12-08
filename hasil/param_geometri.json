@@ -1,0 +1,13 @@
+{
+  "detektor": "SIFT",
+  "rasio_lowe": 0.75,
+  "ambang_ransac": 5.0,
+  "inlier_min": 10,
+  "rasio_inlier_min": 0.5,
+  "ukuran_daun": [
+    512,
+    256
+  ],
+  "sebaran_min": 0.15,
+  "kuadran_min": 4
+}

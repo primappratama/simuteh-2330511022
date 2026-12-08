@@ -1,0 +1,11 @@
+versi,kondisi,ditemukan,galat_rerata,galat_maks,IoU_daun
+asli,bayangan,0,,,
+asli,gelap,12,2.749,3.241,0.99
+asli,kontras_rendah,12,2.819,3.548,0.988
+asli,normal,12,2.901,3.422,0.99
+asli,terang,12,2.712,3.449,0.991
+v2,bayangan,11,2.383,3.403,0.989
+v2,gelap,12,2.749,3.241,0.99
+v2,kontras_rendah,12,2.819,3.548,0.988
+v2,normal,12,2.901,3.422,0.99
+v2,terang,12,2.712,3.449,0.991
