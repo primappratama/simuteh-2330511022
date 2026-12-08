@@ -1,0 +1,18 @@
+{
+  "fitur": [
+    "persen_bercak",
+    "jumlah_bercak",
+    "rerata_luas_bercak",
+    "persen_kuning",
+    "simpang_H",
+    "simpang_R"
+  ],
+  "kriteria": "F_kelas >= 1; F_kelas/F_kondisi >= 5; |r| >= 0,95 dibuang kecuali F_sehat_vs_ringan >= 2x kembarannya",
+  "dibuang_karena_korelasi": {
+    "hue02": "r = 0.97 dengan persen_bercak, r = 0.97 dengan jumlah_bercak",
+    "hue01": "r = 0.96 dengan persen_bercak"
+  },
+  "catatan": {
+    "jumlah_bercak": "dipakai walau r = 0.96 dengan persen_bercak: F_sehat_vs_ringan 5.59"
+  }
+}
