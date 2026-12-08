@@ -1,2 +1,3 @@
 tanggal,kegiatan,yang dikerjakan,hasil,umpan balik mitra,rencana perbaikan
 2026-12-08,P7 segmentasi,"Bandingkan ambang, K-means, region growing, watershed; modul segmentasi.py",Akurasi kelas 0.983; galat jumlah 0.13,belum ada (data sintetis),uji pada foto nyata; ambang lokal untuk foto teduh
+2026-12-08,P12 CNN dan transfer learning,"CNN dari awal, augmentasi, MobileNetV2 dua tahap, perbandingan dengan SVM P11 pada pembagian yang sama",F1 uji SVM 1.000; TL kepala saja 0.831; keputusan: SVM fitur rekayasa,belum ada (data sintetis),uji pada foto nyata; TL dicoba ulang bila foto nyata sudah ratusan per kelas

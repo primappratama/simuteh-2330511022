@@ -4,6 +4,9 @@ matplotlib==3.11.2
 scikit-image==0.26.0
 pandas==3.0.5
 pillow==12.3.0
+scikit-learn==1.9.1
+joblib
+tensorflow==2.22.0
 nbformat
 nbconvert
 ipykernel

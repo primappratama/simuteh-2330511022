@@ -1,0 +1,3 @@
+masukan,F1 makro uji,recall sehat,recall ringan,recall berat,F1 makro 60 citra,recall ringan 60 citra,salah tebak di uji (aktual->prediksi)
+potongan daun,0.8305555555555554,0.6,0.95,0.95,0.8491918316699293,0.95,"sehat->ringan: 8, ringan->berat: 1, berat->ringan: 1"
+citra utuh,0.9170419011882428,0.95,0.9,0.9,0.913947840777109,0.75,"sehat->ringan: 1, ringan->sehat: 1, ringan->berat: 1, berat->ringan: 2"

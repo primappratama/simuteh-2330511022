@@ -1,0 +1,6 @@
+Pertimbangan,Kondisi proyek,Bukti dari P11-P12
+Ketersediaan data,60 daun latih per kelas (sintetis),"F1 pada 10 daun per kelas: SVM 0.98, TL 0.88, CNN dari awal 0.37"
+Sumber daya komputasi,laptop atau Colab CPU; GPU tidak selalu ada,waktu latih SVM 1 detik vs TL kepala saja 15 detik
+Interpretabilitas,petani dan pengepul perlu alasan penurunan mutu,SVM: persen bercak dan jumlah bercak dapat ditunjukkan langsung; CNN: perlu peta oklusi (Langkah 5.3)
+Kinerja pada data uji,pembagian data identik dengan P11,F1 makro SVM 1.000; TL kepala saja 0.831
+Keputusan,SVM fitur rekayasa (P11) sebagai model utama; MobileNetV2 transfer learning sebagai pembanding,"F1 uji SVM 1.000 vs TL kepala saja 0.831; pada 10 daun per kelas SVM 0.98 vs TL 0.88; alasan bisa ditunjukkan langsung (persen dan jumlah bercak), cukup CPU; TL dicoba ulang setelah ada ratusan foto nyata per kelas"

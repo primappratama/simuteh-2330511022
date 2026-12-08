@@ -8,3 +8,6 @@ __pycache__/
 laporan/*.zip
 laporan/arsip/
 laporan/opsi/
+
+# model CNN P12 (sekitar 22 MB) ada di Kode_P12_2330511022.zip dan dibuat ulang oleh notebook
+hasil/*.keras
