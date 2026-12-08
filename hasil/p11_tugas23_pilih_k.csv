@@ -1,0 +1,5 @@
+fitur,cara memilih k,k,skor yang dilaporkan,F1 pada 60 citra P1-P10,laporan - data baru
+terpilih P9,dipilih dengan skor uji (bocor),1,1.0,0.9833,0.0167
+terpilih P9,dipilih dengan validasi silang,1,0.9792,0.9833,-0.0042
+semua fitur,dipilih dengan skor uji (bocor),27,0.7566,0.7214,0.0352
+semua fitur,dipilih dengan validasi silang,7,0.7504,0.7521,-0.0017
