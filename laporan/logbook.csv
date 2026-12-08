@@ -1,0 +1,2 @@
+tanggal,kegiatan,yang dikerjakan,hasil,umpan balik mitra,rencana perbaikan
+2026-12-08,P7 segmentasi,"Bandingkan ambang, K-means, region growing, watershed; modul segmentasi.py",Akurasi kelas 0.983; galat jumlah 0.13,belum ada (data sintetis),uji pada foto nyata; ambang lokal untuk foto teduh

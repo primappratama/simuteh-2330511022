@@ -4,8 +4,8 @@ Membangkitkan dataset citra sintetis daun teh untuk studi kasus SIMUTEH.
 Setiap mahasiswa memakai SEED = 4 digit terakhir NIM sehingga datanya berbeda.
 
 Keluaran (folder data/sintetis/):
-  citra/        citra berwarna hasil "pemotretan" (dengan gangguan cahaya dan derau)
-  bersih/       citra yang sama tanpa gangguan (acuan mutu)
+  citra/    citra berwarna hasil "pemotretan" (dengan gangguan cahaya dan derau)
+  bersih/   citra yang sama tanpa gangguan (acuan mutu)
   mask_daun/    mask area daun (255 = daun)
   mask_bercak/  mask area bercak penyakit (255 = bercak)
   label.csv     nama_file, kelas, kondisi_cahaya, persen_bercak
@@ -15,7 +15,7 @@ import csv
 import cv2
 import numpy as np
 
-SEED = 1022          # 4 digit terakhir NIM 2330511022
+SEED = 1022          # GANTI dengan 4 digit terakhir NIM Anda
 N_PER_KELAS = 20     # 20 citra x 3 kelas = 60 citra
 H, W = 480, 640
 KELAS = ["sehat", "ringan", "berat"]
@@ -33,7 +33,7 @@ def gambar_daun(img, mask):
     ay = int(rng.integers(95, 125))
     sudut = float(rng.uniform(-25, 25))
     hijau = np.array([rng.integers(35, 60), rng.integers(120, 150),
-                      rng.integers(45, 75)])  # BGR
+                      rng.integers(45, 75)])               # BGR
     cv2.ellipse(img, (cx, cy), (ax, ay), sudut, 0, 360, hijau.tolist(), -1)
     cv2.ellipse(mask, (cx, cy), (ax, ay), sudut, 0, 360, 255, -1)
     # tulang daun utama dan cabang
@@ -63,11 +63,11 @@ def gambar_bercak(img, mask_daun, mask_bercak, kelas):
         r = int(rng.integers(r_min, r_maks + 1))
         pusat = (int(xs[i]), int(ys[i]))
         warna = [int(rng.integers(70, 100)), int(rng.integers(165, 190)),
-                 int(rng.integers(185, 210))]  # BGR pucat
-        cv2.circle(img, pusat, r + 2, (40, 80, 110), -1)  # tepi cokelat
+                 int(rng.integers(185, 210))]               # BGR pucat
+        cv2.circle(img, pusat, r + 2, (40, 80, 110), -1)    # tepi cokelat
         cv2.circle(img, pusat, r, warna, -1)
         cv2.circle(mask_bercak, pusat, r + 2, 255, -1)
-    mask_bercak &= mask_daun  # bercak hanya di daun
+    mask_bercak &= mask_daun                                # bercak hanya di daun
 
 
 def ganggu_cahaya(img, kondisi):
@@ -80,10 +80,10 @@ def ganggu_cahaya(img, kondisi):
     elif kondisi == "kontras_rendah":
         f = 0.35 * f + 95
     elif kondisi == "bayangan":
-        gx = np.linspace(1.15, 0.30, W, dtype=np.float32)  # separuh teduh
+        gx = np.linspace(1.15, 0.30, W, dtype=np.float32)   # separuh teduh
         f = f * gx[None, :, None]
     sigma = float(rng.uniform(6, 14))
-    f = f + rng.normal(0, sigma, f.shape)  # derau sensor
+    f = f + rng.normal(0, sigma, f.shape)                   # derau sensor
     return np.clip(f, 0, 255).astype(np.uint8)
 
 
@@ -96,7 +96,7 @@ def main():
         for j in range(N_PER_KELAS):
             nomor += 1
             latar = np.array([rng.integers(150, 190), rng.integers(170, 205),
-                              rng.integers(185, 215)])  # nampan anyaman
+                              rng.integers(185, 215)])      # nampan anyaman
             img = np.ones((H, W, 3), np.uint8) * latar.astype(np.uint8)
             img = cv2.add(img, rng.integers(0, 12, (H, W, 3)).astype(np.uint8))
             m_daun = np.zeros((H, W), np.uint8)

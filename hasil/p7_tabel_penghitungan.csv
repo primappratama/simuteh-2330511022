@@ -1,0 +1,8 @@
+metode,MAE jumlah,bias,porsi tepat,MAE kelas berat
+komponen terhubung (P6),0.32,-0.32,0.7,0.5
+watershed slide f=0.3,0.32,-0.22,0.75,0.55
+watershed slide f=0.5,1.05,-1.05,0.55,1.95
+watershed jarak min=5,0.28,-0.02,0.8,0.45
+watershed jarak min=7,0.22,-0.08,0.8,0.35
+watershed jarak min=10,0.28,-0.12,0.75,0.45
+watershed jarak min=15,0.32,-0.28,0.7,0.55
